@@ -45,9 +45,8 @@ It's time for you to install the Flutter toolkit on your machine and start with 
 
 Follow any of the given links for the same:
 
-* https://radixweb.com/blog/install-flutter-on-windows-mac-and-android
 * https://medium.com/@kaustubh8g/how-to-install-and-setup-flutter-to-run-your-first-app-a5dc71a669b
-* https://youtu.be/hfz_AraTk_k - If you prefer a video over articles 
+* https://youtu.be/hfz_AraTk_k - If you prefer a video over article 
 
 
  
