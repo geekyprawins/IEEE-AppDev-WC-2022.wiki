@@ -46,7 +46,14 @@ It's time for you to install the Flutter toolkit on your machine and start with 
 Follow any of the given links for the same:
 
 * https://medium.com/@kaustubh8g/how-to-install-and-setup-flutter-to-run-your-first-app-a5dc71a669b
-* https://youtu.be/hfz_AraTk_k - If you prefer a video over article 
+* https://youtu.be/hfz_AraTk_k - If you prefer a video over the article.
+
+In case you couldn't follow the above steps:
+
+[Much detailed video explanation!](https://1drv.ms/u/s!AhILDOOfj_4ch-Y-Bjp0-t_WZsH8mw?e=PA6qQD)
+
+
+
 
 
  
