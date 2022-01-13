@@ -39,7 +39,7 @@ Related links:
 
 ***
 
-### Installing and setup
+### Installation and setup
 
 It's time for you to install the Flutter toolkit on your machine and start with the development!
 
