@@ -50,7 +50,7 @@ Follow any of the given links for the same:
 
 In case you couldn't follow the above steps:
 
-[Much detailed video explanation!](https://1drv.ms/u/s!AhILDOOfj_4ch-Y-Bjp0-t_WZsH8mw?e=PA6qQD)
+[Much detailed video explanation!](https://drive.google.com/drive/folders/12jXuX54A2NsZOUu7ygkMEluhylzmzfgN?usp=sharing)
 
 
 
