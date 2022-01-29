@@ -1,5 +1,5 @@
 # Programming paradigms in DART 
-## Resources:
+Resources:
 You can go through the following article to get started with Dart: 
 https://medium.com/@mihalkrasnov/the-basics-of-dart-programing-language-934439134238 
 
