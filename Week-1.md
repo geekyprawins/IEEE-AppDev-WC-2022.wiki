@@ -9,7 +9,12 @@ The following are some videos which will help you learn Dart:
 1) https://www.youtube.com/watch?v=FLQ-Vhw1NYQ -a quick primer to the Dart language
 2) https://youtu.be/Ej_Pcr4uC2Q - Dart Programming full course 
 
-Checklist: 
+## Checklist 
+After going through through the resources, make sure you are clear with the following topics:
+1) Datatypes and operators
+2) Loops and conditionals
+3) Collections [Lists, Sets and Maps] 
+4) Functions and classes
 
 
  
