@@ -1,6 +1,6 @@
 # Programming paradigms in Dart
 
-You can practise dart on Dart Pad here - https://dartpad.dartlang.org/
+You can practice Dart on Dart Pad here - https://dartpad.dartlang.org/
 ## Resources
 You can go through the following articles to get started with Dart: 
 1) https://www.geeksforgeeks.org/dart-tutorial/
@@ -19,7 +19,7 @@ After going through through the resources, make sure you are clear with the foll
 5) Classes and objects 
 6) Dart Utilities - async, await, etc.
 
-
+Happy learning :)
 
 
  
