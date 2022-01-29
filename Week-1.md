@@ -15,7 +15,11 @@ After going through through the resources, make sure you are clear with the foll
 1) Datatypes and operators
 2) Loops and conditionals
 3) Collections [Lists, Sets and Maps] 
-4) Functions and classes
+4) Functions 
+5) Classes and objects 
+6) Dart Utilities - async, await, etc.
+
+
 
 
  
