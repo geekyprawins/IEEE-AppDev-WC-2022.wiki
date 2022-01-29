@@ -2,8 +2,9 @@
 
 You can practise dart on Dart Pad here - https://dartpad.dartlang.org/
 ## Resources
-You can go through the following article to get started with Dart: 
-https://medium.com/@mihalkrasnov/the-basics-of-dart-programing-language-934439134238 
+You can go through the following articles to get started with Dart: 
+1) https://www.geeksforgeeks.org/dart-tutorial/
+2) https://medium.com/@mihalkrasnov/the-basics-of-dart-programing-language-934439134238 
 
 The following are some videos which will help you learn Dart:
 1) https://www.youtube.com/watch?v=FLQ-Vhw1NYQ -a quick primer to the Dart language
