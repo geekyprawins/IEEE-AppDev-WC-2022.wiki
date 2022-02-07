@@ -41,6 +41,32 @@ Follow the videos and learn how a basic flutter app is created from scratch:
 
 https://drive.google.com/drive/folders/1CY6FaD_SjfqmWLeJOywRzPhUnPnXSa7N?usp=sharing 
 
+# Bonus resources
+
+5 Youtube channels to subscribe for Flutter Dev:
+
+1. https://www.youtube.com/c/flutterdev/featured
+
+2. https://www.youtube.com/channel/UCJm7i4g4z7ZGcJA_HKHLCVw
+
+3. https://www.youtube.com/channel/UC0FD2apauvegCcsvqIBceLA
+
+4. https://www.youtube.com/c/FlutterExplained
+
+5. https://www.youtube.com/channel/UCNaJHBXsvbfkItVMNmzmTPQ
+
+5 Blogs and websites for Flutter dev:
+
+1. https://medium.com/flutter-community
+
+2. https://medium.com/flutterdevs
+
+3. https://fluttergems.dev/
+
+4. https://abhishekdoshi26.medium.com/
+
+5. https://blog.geekyants.com/flutter/home
+
 
 
 
