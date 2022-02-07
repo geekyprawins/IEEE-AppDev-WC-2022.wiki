@@ -35,4 +35,13 @@ https://youtu.be/aohkII1C4JY
 https://youtu.be/AYNhO9dcbBI
 
 
+# I am Rich - Code an app from scratch
+
+Follow the videos and learn how a basic flutter app is created from scratch: 
+
+https://drive.google.com/drive/folders/1CY6FaD_SjfqmWLeJOywRzPhUnPnXSa7N?usp=sharing 
+
+
+
+
 
