@@ -68,6 +68,9 @@ https://drive.google.com/drive/folders/1CY6FaD_SjfqmWLeJOywRzPhUnPnXSa7N?usp=sha
 5. https://blog.geekyants.com/flutter/home
 
 
+# Tip
 
+Whenever any error shows up in the terminal while developing apps or in general anything, do not hesitate to copy-paste the same on google. Most likely several others might have faced the same issue and hence, most likely that you find the solution to fix the error!
+You'll soon realize that [Stackoverflow](https://stackoverflow.com/) is a life savior!
 
 
